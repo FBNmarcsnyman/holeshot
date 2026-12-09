@@ -18110,6 +18110,143 @@ gk_nature: [
   });
 })(typeof window !== 'undefined' ? window : globalThis);
 
+/* Batch of 9 December 2026: six new questions for every general knowledge list. */
+(function (root) {
+  'use strict';
+  root.RS.addQuestions('jordy', '2026-12-09', {
+gk_space: [
+  { q: `Saturn's biggest moon, Titan, has lakes and rivers on its surface. What are they filled with?`, a: `Liquid methane and ethane`, w: [`Water`, `Melted rock`, `Liquid oxygen`], why: `Titan is far too cold for liquid water on top. Methane and ethane, which are gases on Earth, stay liquid there.` },
+  { tf: true, q: `True or false: the Moon is slowly drifting away from Earth, by a few centimetres every year.`, why: `Laser beams bounced off mirrors left by the Apollo astronauts show the Moon moves about 3,8 cm further away each year.` },
+  { q: `In 2021, NASA landed a rover in Mars's Jezero Crater. Its name is ___.`, t: [`Perseverance`], why: `Perseverance is searching an ancient dry river delta on Mars for signs of past life.`, h: `It is a long word that starts with P and means never giving up.` },
+  { q: `About how long does moonlight take to travel from the Moon to Earth?`, a: `A little over one second`, w: [`About 8 minutes`, `About one hour`, `It arrives at once`], why: `Light travels about 300 000 km every second. The Moon is about 384 000 km away, so light takes roughly 1,3 seconds.` },
+  { q: `Which planet is the densest in the solar system, packing the most stuff into each cubic centimetre?`, a: `Earth`, w: [`Jupiter`, `Mercury`, `Saturn`], why: `Earth has a heavy core of iron and nickel. The giant planets are huge but made of light gas, so Earth is denser.` },
+  { q: `What happens in a total lunar eclipse?`, a: `Earth moves between the Sun and the Moon, and its shadow falls on the Moon`, w: [`The Moon moves between the Sun and Earth`, `The Sun moves behind the Moon`, `The Moon runs out of light for a night`], why: `A lunar eclipse always happens at full moon, when the Sun, Earth and Moon line up with Earth in the middle.` },
+],
+gk_animals: [
+  { q: `A group of flamingos is called a...`, a: `Flamboyance`, w: [`Parade`, `Blush`, `Chorus`], why: `Flamboyance suits a flock of bright pink birds.` },
+  { tf: true, q: `True or false: a sloth comes down from its tree to the ground about once a week to go to the toilet.`, why: `Sloths move so slowly, and risk so much on the ground, that they save their toilet trips for about once a week.` },
+  { q: `Animals that eat both plants and meat are called ___.`, t: [`omnivores`, `omnivore`], why: `Omni means "all". Bears, pigs and people are omnivores.`, h: `Think of what a bear eats.` },
+  { q: `Which is the biggest of all the cats alive today?`, a: `The tiger`, w: [`The lion`, `The leopard`, `The jaguar`], why: `A big male tiger can weigh over 200 kg, more than most lions.` },
+  { q: `Experiments suggest that a zebra's stripes help it to...`, a: `Avoid being bitten by flies`, w: [`Run faster`, `Find water`, `Keep warm at night`], why: `Biting flies find it harder to land on striped coats. This is the best-supported idea for why zebras have stripes.` },
+  { tf: false, q: `True or false: a cheetah can keep running at its top speed for many minutes.`, why: `A cheetah is only that fast for a short burst, about half a minute, and then it must rest.` },
+],
+gk_sa: [
+  { q: `Which city is South Africa's judicial capital, where the Supreme Court of Appeal sits?`, a: `Bloemfontein`, w: [`Durban`, `Pietermaritzburg`, `Kimberley`], why: `Pretoria is the executive capital, Cape Town the legislative one, and Bloemfontein is the judicial capital.` },
+  { tf: true, q: `True or false: MeerKAT, a field of 64 radio telescope dishes, stands in the Karoo.`, why: `The Karoo is dry, flat and far from cities, so there is very little radio noise to disturb the telescopes.` },
+  { q: `In South African money, one rand is made up of 100 ___.`, t: [`cents`, `cent`], why: `Rand and cents work like dollars and cents. R1 = 100 c.`, h: `A hundred of these make a rand.` },
+  { q: `The Garden Route, famous for forests, lagoons and beaches, runs along which coast?`, a: `The south coast`, w: [`The west coast`, `The east coast`, `The north coast`], why: `The route runs between Mossel Bay and the Storms River on South Africa's southern coast.` },
+  { q: `Which old Cape Town fortress, built by the Dutch in the 1600s, has five pointed corners like a star?`, a: `The Castle of Good Hope`, w: [`The Union Buildings`, `Fort Hare`, `The Voortrekker Monument`], why: `The Castle of Good Hope is the oldest surviving colonial building in South Africa.` },
+  { tf: true, q: `True or false: the Kruger National Park is named after a former president, Paul Kruger.`, why: `Paul Kruger led the old Transvaal republic and helped to start the reserve that became the park.` },
+],
+gk_world: [
+  { q: `Lusaka is the capital city of which country?`, a: `Zambia`, w: [`Malawi`, `Zimbabwe`, `Angola`], why: `Lusaka is in the south of Zambia, a country just north of Zimbabwe.` },
+  { tf: true, q: `True or false: the Nile River flows north, from Africa's interior towards the Mediterranean Sea.`, why: `Most rivers we know flow south, but the Nile flows north into the sea past Cairo.` },
+  { q: `The long, thin country that runs down the western edge of South America, shaped like a ribbon, is ___.`, t: [`Chile`], why: `Chile is about 4 300 km from top to bottom, but on average only about 180 km wide.`, h: `It is a long thin country with Santiago as its capital.` },
+  { q: `The Amazon River flows into which ocean?`, a: `The Atlantic Ocean`, w: [`The Pacific Ocean`, `The Indian Ocean`, `The Arctic Ocean`], why: `The Amazon starts in the Andes, near the Pacific, but flows right across South America to the Atlantic.` },
+  { q: `The Skeleton Coast National Park, with foggy shores and many old shipwrecks, is in which country?`, a: `Namibia`, w: [`Zambia`, `Mozambique`, `Botswana`], why: `Cold sea currents, thick fog and rocky shores wrecked many ships on Namibia's coast.` },
+  { tf: true, q: `True or false: the Mediterranean Sea touches Africa, Europe and Asia.`, why: `Countries like Egypt (Africa), Italy (Europe) and Turkey and Lebanon (Asia) all have a Mediterranean coast.` },
+],
+gk_sport: [
+  { q: `In motocross, what is a "scrub" over a jump?`, a: `Keeping the bike low and flat in the air so it lands sooner`, w: [`Cleaning the bike between races`, `Landing on the front wheel`, `Going over the jump very slowly`], why: `A scrub throws the bike sideways and low, so the rider spends less time in the air and gets back on the throttle sooner.` },
+  { q: `Which South African swimmer beat Michael Phelps in the 200 m butterfly at the 2012 Olympics?`, a: `Chad le Clos`, w: [`Cameron van der Burgh`, `Roland Schoeman`, `Penny Heyns`], why: `Chad le Clos won gold in London in 2012, touching the wall just before Phelps.` },
+  { q: `In cricket, a "maiden over" is an over in which...`, a: `no runs are scored off the bowler`, w: [`a wicket falls with every ball`, `every ball is hit for four`, `the bowler is a beginner`], why: `A maiden is a very good over for the bowler: all six balls, and not one run.` },
+  { tf: true, q: `True or false: a Formula 1 pit crew can change all four tyres in under three seconds.`, why: `Top teams do it in about two seconds, with a crew member on each wheel.` },
+  { q: `A race in which teammates pass a baton to each other is called a ___ race.`, t: [`relay`], why: `Each runner in a relay runs one leg, then hands the baton on.`, h: `Each runner hands on a baton.` },
+  { tf: true, q: `True or false: in soccer, a goal can be scored directly from a corner kick.`, why: `A corner kick is a free kick that can go straight into the goal. Scoring this way is rare and is sometimes called an Olympic goal.` },
+],
+gk_inventions: [
+  { q: `A hovercraft can glide over both water and land because it rides on...`, a: `a cushion of air blown down beneath it`, w: [`big floating rubber tyres`, `a row of small wheels`, `hidden skis`], why: `Big fans push air under the craft and a flexible skirt holds it in, so the craft floats just above the surface.` },
+  { q: `Fitting a bigger sprocket on the rear wheel of a dirt bike gives...`, a: `more pulling power but a lower top speed`, w: [`a higher top speed but less pulling power`, `more of both`, `less of both`], why: `A bigger rear sprocket is like a lower gear: the bike pulls harder from a standing start but tops out sooner.` },
+  { q: `A ship that can travel under the water is called a ___.`, t: [`submarine`, `a submarine`], why: `Sub means "under" and marine means "of the sea".`, h: `"Sub" means under.` },
+  { tf: true, q: `True or false: sound cannot travel through a vacuum, a space with nothing in it.`, why: `Sound is a vibration passing from one particle to the next, so it needs something to travel through, such as air, water or metal.` },
+  { q: `The fixed point that a lever turns on is called the...`, a: `Fulcrum`, w: [`Load`, `Effort`, `Axle`], why: `On a see-saw, the fulcrum is the middle point that the plank pivots on.` },
+  { q: `Guglielmo Marconi is famous for developing...`, a: `Radio`, w: [`The telephone`, `Television`, `The typewriter`], why: `Marconi sent the first radio signals across the Atlantic Ocean in 1901.` },
+],
+gk_body: [
+  { q: `The three tiny bones in your middle ear are named after a hammer, an anvil and a...`, a: `Stirrup`, w: [`Saddle`, `Pedal`, `Spur`], why: `The stirrup is the smallest bone in your body. It looks like the stirrup on a horse's saddle.` },
+  { tf: true, q: `True or false: you are born with two kidneys, but a person can live a healthy life with only one.`, why: `One kidney can do the work of two. This is why people can donate a kidney to someone who needs it.` },
+  { q: `The pancreas makes a hormone called ___, which helps control the sugar in your blood.`, t: [`insulin`], why: `People whose bodies cannot make enough insulin have diabetes.`, h: `The pancreas makes this hormone, and some people take it by injection.` },
+  { q: `How many pairs of chromosomes are in most of your body's cells?`, a: `23 pairs`, w: [`12 pairs`, `46 pairs`, `32 pairs`], why: `You have 46 chromosomes, which makes 23 pairs. You get one of each pair from each parent.` },
+  { q: `The bendy part of your ear and the tip of your nose are made of tough, bendy stuff called...`, a: `Cartilage`, w: [`Muscle`, `Tendon`, `Skin and fat`], why: `Cartilage is firmer than muscle but softer than bone. It also covers the ends of bones in your joints.` },
+  { tf: false, q: `True or false: red blood cells are made in your heart.`, why: `Your heart only pumps blood. Red blood cells are made in the bone marrow, inside your bones.` },
+],
+gk_earth: [
+  { q: `What is a river delta?`, a: `Land built from mud where a river splits up and meets the sea`, w: [`The place where a river starts`, `A waterfall in a river`, `A deep pool at the bottom of a river`], why: `A slowing river drops its mud and sand where it meets the sea, building flat land. The Nile delta is a famous one.` },
+  { tf: true, q: `True or false: about 6 000 years ago, much of the Sahara was green, with lakes and grassland.`, why: `Shifts in Earth's tilt once brought heavy rains. People drew cattle and swimmers on cave walls in what is now dry desert.` },
+  { q: `On a map, a line that joins places of the same height above sea level is a ___ line.`, t: [`contour`, `contours`], why: `Lines close together on a contour map mean steep ground. Lines far apart mean flat ground.`, h: `These lines show how steep the ground is.` },
+  { q: `What is erosion?`, a: `Rock and soil being worn away and carried off by water, wind or ice`, w: [`Rock being melted by a volcano`, `New rock forming at the bottom of the sea`, `Plants growing in cracks in a rock`], why: `Rivers, wind and glaciers slowly wear down mountains. They carry the pieces away and drop them somewhere else.` },
+  { q: `About how much of the air we breathe is oxygen?`, a: `About 21%`, w: [`About 78%`, `About 50%`, `About 5%`], why: `About one fifth of the air is oxygen. Most of the rest, about 78%, is nitrogen.` },
+  { tf: true, q: `True or false: hurricanes, typhoons and cyclones are the same kind of storm, with different names in different places.`, why: `Strong spinning storms over warm seas are called hurricanes in the Atlantic, typhoons in the north-west Pacific, and cyclones in the Indian Ocean.` },
+],
+  });
+  root.RS.addQuestions('kash', '2026-12-09', {
+gk_animals: [
+  { q: `What is a baby chicken called?`, a: `A chick`, w: [`A cub`, `A calf`, `A kid`], why: `A baby chicken, just out of its egg, is a chick.` },
+  { q: `Which sea animal has a hard shell, ten legs and walks sideways?`, a: `A crab`, w: [`A starfish`, `A jellyfish`, `A seahorse`], why: `A crab's legs bend sideways, so it scuttles sideways along the sand.` },
+  { tf: true, q: `True or false: a hippo can run faster than a person.`, why: `Even though hippos are heavy, they can run about 30 km/h over a short way. That is faster than most people.` },
+  { q: `A baby dog is called a ___.`, t: [`puppy`, `pup`], why: `A baby dog is a puppy. A baby cat is a kitten.`, h: `It is a young dog.` },
+  { q: `How many humps does a Bactrian camel have?`, a: `Two`, w: [`One`, `Three`, `None`], why: `Bactrian camels have two humps. The camels with one hump are called dromedaries.` },
+  { tf: true, q: `True or false: elephants can swim.`, why: `Elephants are good swimmers. They can even use their trunks like a snorkel.` },
+],
+gk_space: [
+  { q: `Which planet is fourth from the Sun?`, a: `Mars`, w: [`Venus`, `Jupiter`, `Mercury`], why: `The order from the Sun is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.` },
+  { tf: true, q: `True or false: Venus spins the opposite way to most of the other planets.`, why: `Venus spins backwards, clockwise when seen from above, while Earth spins the other way. It also spins very slowly.` },
+  { q: `The Moon shines because it bounces back light from the ___.`, t: [`Sun`, `sun`, `the Sun`], why: `The Moon makes no light of its own. We see it because sunlight bounces off its rocky surface.`, h: `It is the star at the centre of our solar system.` },
+  { q: `Which planet is nearly the same size as the Earth, and is sometimes called Earth's twin?`, a: `Venus`, w: [`Mercury`, `Jupiter`, `Neptune`], why: `Venus is almost as big as the Earth, but it is much hotter, with thick clouds.` },
+  { q: `Which object looks the brightest in the night sky?`, a: `The Moon`, w: [`A star`, `A comet`, `A satellite`], why: `The Moon is so close to Earth that it shines more brightly than any star or planet.` },
+  { tf: true, q: `True or false: Jupiter is a giant ball of gas with no solid ground to stand on.`, why: `Jupiter is a gas giant. If you tried to land on it, you would sink down through thicker and thicker gas.` },
+],
+gk_sa: [
+  { q: `Which city is the capital of KwaZulu-Natal?`, a: `Pietermaritzburg`, w: [`Durban`, `Richards Bay`, `Ladysmith`], why: `Durban is the biggest city, but the provincial government sits in Pietermaritzburg.` },
+  { q: `Which of these animals is one of the Big Five?`, a: `The buffalo`, w: [`The giraffe`, `The zebra`, `The hippo`], why: `The Big Five are the lion, leopard, rhino, elephant and buffalo.` },
+  { tf: true, q: `True or false: many Durban beaches have shark nets to keep swimmers safe.`, why: `Nets are put out beyond the waves to cut down the chance of a shark coming close to swimmers.` },
+  { q: `What is a vetkoek?`, a: `A fried ball of dough, often filled with mince`, w: [`A kind of sausage`, `A tall glass of milk`, `A sweet made of coconut`], why: `Vetkoek means "fat cake" in Afrikaans. It is often filled with mince or jam.` },
+  { q: `The flat-topped mountain that looks over Cape Town is called ___ Mountain.`, t: [`Table`], why: `Its flat top looks like a table, which is how it got its name.`, h: `Think of a piece of furniture.` },
+  { q: `Durban's famous beachfront, with its beaches and promenade, is called the Golden ___.`, t: [`Mile`, `mile`], why: `The Golden Mile is the stretch of beaches and promenade along Durban's beachfront, beside the Indian Ocean.`, h: `It is a measure of distance.` },
+],
+gk_world: [
+  { q: `Gaborone is the capital of which country?`, a: `Botswana`, w: [`Namibia`, `Zambia`, `Lesotho`], why: `Gaborone is in the south-east of Botswana, close to the South African border.` },
+  { q: `Which country is the biggest in Africa by area?`, a: `Algeria`, w: [`Egypt`, `South Africa`, `Kenya`], why: `Algeria, in the north of Africa, is the biggest country on the continent. Much of it is Sahara Desert.` },
+  { tf: true, q: `True or false: the Nile River flows through Egypt.`, why: `Egypt's big cities, including Cairo, are along the Nile. Most of the rest of Egypt is desert.` },
+  { q: `The capital city of Japan is ___.`, t: [`Tokyo`], why: `Tokyo is one of the biggest cities in the world.`, h: `It is on the island of Honshu.` },
+  { q: `What does the key on a map tell you?`, a: `What the symbols and colours mean`, w: [`Who drew the map`, `How old the map is`, `How to fold the map`], why: `The key, or legend, explains each symbol, such as a blue line for a river.` },
+  { q: `On most maps, which direction is at the top?`, a: `North`, w: [`South`, `East`, `West`], why: `Maps are drawn with north at the top, south at the bottom, east on the right and west on the left.` },
+],
+gk_sport: [
+  { q: `Why do motocross riders wear goggles with tear-offs?`, a: `They pull off a muddy layer to see clearly again`, w: [`To make the goggles stronger`, `To change the colour of the lenses`, `To cool the rider's nose`], why: `Tear-offs are thin clear sheets stacked on the lens. When one gets dirty, the rider pulls it off and sees clearly again.` },
+  { q: `What do athletes win at the Olympic Games for coming third?`, a: `A bronze medal`, w: [`A silver medal`, `A gold medal`, `A copper cup`], why: `Gold is for first, silver for second and bronze for third.` },
+  { tf: true, q: `True or false: in rugby, a try is scored by putting the ball down on or over the other team's try line.`, why: `The player has to ground the ball. A try is worth five points.` },
+  { q: `In soccer, a kick taken from the corner of the field is called a ___ kick.`, t: [`corner`], why: `A corner kick is given to the attackers when the defenders kick the ball out over their own goal line.`, h: `The kick is taken from a quarter circle in the corner.` },
+  { q: `How many runners are in a 4 x 100 m relay team?`, a: `4`, w: [`2`, `6`, `10`], why: `The 4 shows how many runners there are. Each one runs 100 m before passing the baton.` },
+  { q: `Why do motocross riders wear a chest protector?`, a: `To protect their chest, ribs and back in a fall`, w: [`To keep their jersey clean`, `To make the bike go faster`, `To keep their hands warm`], why: `A chest protector is hard armour under the jersey. It spreads out the knock if a rider falls or is hit by a stone.` },
+],
+gk_body: [
+  { q: `What do your muscles do?`, a: `Pull on your bones to make you move`, w: [`Make your blood`, `Turn food into energy`, `Carry messages to your brain`], why: `Muscles get shorter, which pulls on the bones. This bends your arms and legs.` },
+  { q: `Which mineral in milk and cheese helps make your bones and teeth strong?`, a: `Calcium`, w: [`Iron`, `Salt`, `Sugar`], why: `Calcium makes bones hard. Children need plenty of it while their bones grow.` },
+  { tf: false, q: `True or false: your eyes can see in a room with no light at all.`, why: `You need some light to see. In a completely dark room, there is nothing for your eyes to pick up.` },
+  { q: `When you cut yourself, the blood goes hard and forms a cover over the cut called a ___.`, t: [`scab`, `a scab`], why: `The scab protects the cut and keeps germs out while new skin grows underneath.`, h: `It is a crust that forms over a cut.` },
+  { q: `What happens to your heartbeat when you are fast asleep?`, a: `It slows down`, w: [`It beats faster`, `It stops for a while`, `It beats the same as when you run`], why: `Your body rests when you sleep, so your heart doesn't need to pump as fast.` },
+  { tf: true, q: `True or false: your muscles get stronger when you use them often.`, why: `Exercise like riding, running and climbing makes muscles stronger.` },
+],
+gk_how: [
+  { q: `Which of these can you see right through?`, a: `Clear glass`, w: [`Wood`, `Cardboard`, `A brick`], why: `Clear glass lets light pass through. We call a material like this transparent.` },
+  { q: `Drops of water form on the outside of a cold glass on a hot day. What is this called?`, a: `Condensation`, w: [`Evaporation`, `Freezing`, `Melting`], why: `The cold glass cools the air next to it, and the water vapour in the air turns back into drops.` },
+  { tf: true, q: `True or false: a bicycle bell makes its sound because a metal part vibrates.`, why: `When the hammer hits the bell, the metal vibrates, and the vibrations travel through the air to your ears.` },
+  { q: `When light bounces off a mirror, what do you see?`, a: `A reflection`, w: [`A shadow`, `A rainbow`, `A tunnel`], why: `A smooth shiny surface sends light back, so you see an image of yourself.` },
+  { q: `Which of these is moved along by wind energy?`, a: `A sailboat`, w: [`A bicycle`, `A train`, `A roller skate`], why: `The wind pushes against the sail and moves the boat along.` },
+  { tf: true, q: `True or false: every magnet has two ends, called poles.`, why: `Every magnet has a north pole and a south pole. Even if you cut a magnet in half, each piece gets two poles.` },
+],
+gk_nature: [
+  { q: `Which of these does a plant need to grow?`, a: `Sunlight and water`, w: [`Plastic and salt`, `Sweets and fizzy drink`, `Darkness and sand`], why: `Plants also need air and some soil. They use sunlight and water to make their food.` },
+  { q: `Which season comes after summer?`, a: `Autumn`, w: [`Spring`, `Winter`, `Summer again`], why: `The seasons go round in order: summer, autumn, winter and spring.` },
+  { tf: true, q: `True or false: most frogs lay their eggs in water.`, why: `Frog eggs hatch into tadpoles, which live in the water until they grow legs and become frogs.` },
+  { q: `A bird's home, made of twigs, grass and feathers, is called a ___.`, t: [`nest`, `a nest`], why: `Birds build nests to keep their eggs and chicks safe and warm.`, h: `Birds lay eggs in it.` },
+  { q: `What is soil mostly made of?`, a: `Tiny bits of rock mixed with dead plants and animals`, w: [`Only sand`, `Water and air`, `Crushed glass`], why: `Over a very long time, rocks break into tiny pieces. These mix with rotted leaves and other dead matter to make soil.` },
+  { tf: true, q: `True or false: rivers flow downhill towards the sea.`, why: `Water runs down from high ground. Most rivers end at the sea.` },
+],
+  });
+})(typeof window !== 'undefined' ? window : globalThis);
+
 /* Big Air: a short ramp-and-tricks side game, opened by the day's pit pass.
    Hold to rev, launch off the kicker, trick in the air, lean to match the landing slope.
    Scores are style points for his own records only. It never earns shop points. */
@@ -23369,7 +23506,7 @@ ${t && H > W && W < 600 ? '<li>Tip: turn your phone sideways for a bigger view.<
   // ---------- staying up to date ----------
   // An open tab or a home screen app keeps running the page it first loaded, old prices and all. So it asks which version
   // is live when it comes back into view and every few minutes, and swaps over between races. build.mjs fills in BUILD.
-  const BUILD = '97657b67a9';
+  const BUILD = 'e7840841e1';
   const BACK_KEY = 'holeshot.back.v1';
   const TRIED_KEY = 'holeshot.tried.v1';
   let liveBuild = null;
