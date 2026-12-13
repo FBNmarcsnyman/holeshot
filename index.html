@@ -18247,6 +18247,488 @@ gk_nature: [
   });
 })(typeof window !== 'undefined' ? window : globalThis);
 
+/* Batch of 13 December 2026: three new questions for the English, geography, history, science, EMS, divisibility and Grade 4 science and maths lists, six for every general knowledge list. */
+(function (root) {
+  'use strict';
+  root.RS.addQuestions('jordy', '2026-12-13', {
+dv_tf: [
+  { tf: true, q: `True or false: if a number divides by 15, it also divides by 5.`, why: `15 is 3 × 5, so every number in the 15 times table is also in the 5 times table.` },
+  { tf: false, q: `True or false: if the digits of a number add up to 15, the number divides by 9.`, why: `A number divides by 9 only when its digits add up to 9, 18, 27 and so on. A sum of 15 is not in the 9 times table (though it does divide by 3).` },
+  { tf: false, q: `True or false: a number that divides by both 6 and 9 must also divide by 54.`, why: `18 divides by both 6 and 9, but not by 54. It only has to divide by 18, the lowest number in both times tables.` },
+],
+eng_punct: [
+  { q: `Which sentence is correct?`, a: `They're going to start the race.`, w: [`Their going to start the race.`, `There going to start the race.`, `Theyre going to start the race.`], why: `They're is short for "they are", so it needs an apostrophe for the missing letter.`, h: `Say it as two words: they ... going to start.` },
+  { q: `Which sentence uses capital letters correctly?`, a: `My birthday is on Friday, 5 March.`, w: [`my birthday is on Friday, 5 March.`, `My birthday is on friday, 5 March.`, `My Birthday Is On Friday, 5 March.`], why: `A sentence starts with a capital letter, and the names of days begin with one too. Other words in the middle of a sentence do not.` },
+  { q: `The marks ( ) used to add extra information to a sentence are called ___.`, t: [`brackets`, `parentheses`, `round brackets`], why: `Brackets (also called parentheses) hold extra information that could be left out.`, h: `The word starts with b.` },
+],
+eng_parts: [
+  { q: `Find the conjunction: We can ride today, but the track is wet.`, a: `but`, w: [`ride`, `today`, `wet`], why: `But joins the two parts of the sentence, so it is a conjunction.` },
+  { tf: true, q: `True or false: in "Kagiso rides well", the word "well" is an adverb.`, why: `Well tells us how Kagiso rides, so it describes the verb. That makes it an adverb.` },
+  { q: `A word that names a person, place or thing is a ___.`, t: [`noun`, `a noun`], why: `A noun names a person, place or thing, like rider, Durban or helmet.`, h: `It is one of the parts of speech and starts with n.` },
+],
+eng_figures: [
+  { q: `What figure of speech is this? The flowers danced in the breeze.`, a: `Personification`, w: [`Simile`, `Metaphor`, `Hyperbole`], why: `Flowers cannot dance. Giving a human action to a thing is personification.` },
+  { q: `What figure of speech is this? His brain is a sponge that soaks up facts.`, a: `Metaphor`, w: [`Simile`, `Hyperbole`, `Alliteration`], why: `It says his brain is a sponge, with no "like" or "as". That is a metaphor.` },
+  { q: `Complete the simile: as light as a ___.`, t: [`feather`, `a feather`], why: `"As light as a feather" compares two things using "as ... as", so it is a simile.`, h: `Think of something very light that birds have.` },
+],
+eng_speech: [
+  { q: `Change to indirect speech: Ruan said, "We won the relay."`, a: `Ruan said that they had won the relay.`, w: [`Ruan said that we won the relay.`, `Ruan said that they win the relay.`, `Ruan said that they will win the relay.`], why: `"We" changes to "they", and the past tense moves one step back to "had won".` },
+  { q: `Change to direct speech: Thandi asked if I wanted a drink.`, a: `Thandi asked, "Do you want a drink?"`, w: [`Thandi asked, "Do I want a drink?"`, `Thandi asked, "Did you wanted a drink?"`, `Thandi asked, "Does you want a drink?"`], why: `Thandi was speaking to me, so her own words use "you". A question in speech marks ends with a question mark inside them.` },
+  { tf: true, q: `True or false: when you change to indirect speech, the speaker's "I" becomes "he" or "she".`, why: `The reporter is no longer the speaker, so "I" changes to the right pronoun for the person who spoke.` },
+],
+eng_syn: [
+  { q: `Which is a synonym for **courteous**?`, a: `polite`, w: [`rude`, `careless`, `loud`], why: `Courteous and polite both mean having good manners.` },
+  { q: `Which is an antonym of **optimistic**?`, a: `pessimistic`, w: [`hopeful`, `cheerful`, `confident`], why: `An optimistic person expects good things. A pessimistic person expects bad things, the opposite.` },
+  { q: `Give an antonym of **accept**.`, t: [`reject`, `refuse`, `decline`], why: `To accept is to take something offered. To reject or refuse is the opposite.`, h: `What would you do to a gift you do not want?` },
+],
+eng_affix: [
+  { q: `Add the suffix -ous to **fame**. Type the new word.`, t: [`famous`], why: `Drop the silent e from fame, then add -ous: famous.`, h: `The e at the end of fame does not stay.` },
+  { q: `What does the prefix **auto-** mean, as in **autograph**?`, a: `Self`, w: [`Other`, `Under`, `Again`], why: `Auto- means self. An autograph is your name written by yourself.` },
+  { q: `Add the prefix **mis-** to **spell** to mean "spell wrongly". Type the whole word.`, t: [`misspell`, `mis-spell`], why: `Mis- means wrongly, so mis + spell makes misspell, with a double s.`, h: `Both the s from the prefix and the s from the word stay.` },
+],
+eng_subject: [
+  { q: `Find the subject: Last weekend, the whole team camped near the dam.`, a: `the whole team`, w: [`Last weekend`, `near the dam`, `camped near the dam`], why: `The subject is who did the camping: the whole team. "Last weekend" only says when.` },
+  { q: `Type the subject: Thunder rumbled.`, t: [`thunder`], why: `Thunder is what the sentence is about. "Rumbled" is the predicate.`, h: `Who or what rumbled?` },
+  { tf: true, q: `True or false: in "Two tired riders pushed their bikes home", the predicate is "pushed their bikes home".`, why: `The predicate says what the subject, "Two tired riders", did.` },
+],
+eng_abstract: [
+  { q: `What is the abstract noun from **high**?`, t: [`height`], why: `High changes to height, the measurement of how high something is.`, h: `Notice the spelling change at the end of the word.` },
+  { q: `Find the abstract noun: The villagers felt great sorrow when the old school closed.`, a: `sorrow`, w: [`villagers`, `school`, `closed`], why: `Sorrow is a feeling you cannot touch, so it is an abstract noun.` },
+  { q: `Form an abstract noun from **important**: Wearing a helmet is of great ___.`, t: [`importance`], why: `Important becomes importance when the -ant ending changes to -ance.`, h: `It ends in -ance.` },
+],
+ems_wants: [
+  { tf: true, q: `True or false: scarcity exists in every country, rich or poor.`, why: `Resources like money, land and time are limited everywhere, while people's wants have no end.` },
+  { q: `Things like water, food and shelter that people must have to survive are called ___.`, t: [`needs`, `need`, `basic needs`], why: `Needs are the things you cannot live without.`, h: `They are the opposite of wants.` },
+  { q: `A farmer grows oranges and sells them at the market. The oranges are…`, a: `goods`, w: [`services`, `income`, `scarcity`], why: `Oranges are things you can see and touch, so they are goods.` },
+],
+ems_economy: [
+  { q: `A company in Gqeberha makes car parts and sells them to a buyer in Germany. This is an…`, a: `export`, w: [`import`, `tax`, `wage`], why: `Goods sold to another country are exports.` },
+  { q: `Which person works in the tertiary sector?`, a: `A nurse at a clinic`, w: [`A miner digging coal`, `A welder making steel gates`, `A farmer picking oranges`], why: `The tertiary sector provides services, like nursing. Mining and farming are primary, and welding is secondary.` },
+  { q: `People and businesses that make goods or provide services are called ___.`, t: [`producers`, `producer`, `a producer`], why: `Producers make goods or provide services for consumers.`, h: `They are the opposite of consumers.` },
+],
+ems_entre: [
+  { q: `You sell 25 mugs of hot chocolate at R12 each. Your costs were R90. What is your profit?`, a: `R210`, w: [`R300`, `R90`, `R120`], why: `Income is 25 × R12 = R300. Profit is R300 − R90 = R210.` },
+  { tf: true, q: `True or false: using some of your profit to buy better equipment can help a business grow.`, why: `Putting profit back into the business can help it make more or better products.` },
+  { q: `A stall sells vetkoek for R5 each, but each one costs R7 to make. What is the problem?`, a: `It loses R2 on every vetkoek`, w: [`The vetkoek are too tasty`, `It makes R2 profit on each one`, `It has too much capital`], why: `The price is lower than the cost, so each sale makes a loss of R2.` },
+],
+ems_budget: [
+  { q: `Your income is R900. You budget R450 for needs, R200 for wants and R150 for savings. How much is not yet planned?`, a: `R100`, w: [`R50`, `R150`, `R200`], why: `R450 + R200 + R150 = R800 is planned. R900 − R800 = R100.` },
+  { tf: true, q: `True or false: interest on savings is money you earn, but interest on a loan is money you pay.`, why: `A bank pays you interest for keeping money with it, but charges you interest for lending you money.` },
+  { q: `Which of these is a variable expense, one that changes from month to month?`, a: `Money spent on takeaways`, w: [`Rent for a flat`, `A monthly bond repayment`, `Monthly school fees`], why: `Rent, bond repayments and school fees are usually the same each month. Takeaways change with what you buy.` },
+],
+geo_u1: [
+  { q: `Which place is the most sparsely populated?`, a: `20 people on 40 km²`, w: [`500 people on 5 km²`, `90 people on 3 km²`, `800 people on 10 km²`], why: `20 ÷ 40 is only half a person per km², far fewer than the other places.`, h: `Work out people ÷ km² for each one.` },
+  { tf: true, q: `True or false: the more people there are in each square kilometre, the higher the population density.`, why: `Population density is the number of people per km², so more people in the same space means a higher density.` },
+  { q: `A town has 6 000 people living on 3 km². What is its population density?`, a: `2 000 people per km²`, w: [`18 000 people per km²`, `200 people per km²`, `3 people per km²`], why: `Divide the people by the area: 6 000 ÷ 3 = 2 000 people per km².`, h: `People ÷ km².` },
+],
+geo_prov: [
+  { q: `Which province has Cape Town as its capital?`, a: `Western Cape`, w: [`Eastern Cape`, `Northern Cape`, `KwaZulu-Natal`], why: `Cape Town is the capital of the Western Cape.` },
+  { tf: true, q: `True or false: the Northern Cape shares a border with Namibia.`, why: `The Northern Cape lies along South Africa's north-western border, next to Namibia.` },
+  { q: `In which province is the city of Durban?`, a: `KwaZulu-Natal`, w: [`Eastern Cape`, `Western Cape`, `Mpumalanga`], why: `Durban is on the Indian Ocean coast of KwaZulu-Natal.` },
+],
+geo_urban: [
+  { q: `Which of these would you most likely see in a rural area?`, a: `A windmill pumping water for cattle`, w: [`A tall office tower`, `A busy freeway interchange`, `A large shopping mall`], why: `Windmills and cattle belong to farming country. The others are found in cities and big towns.` },
+  { tf: false, q: `True or false: rural areas usually have more traffic lights than cities.`, why: `Traffic lights are for busy roads, so cities have far more of them than quiet country areas.` },
+  { q: `Taxi ranks, traffic lights and blocks of flats are typical of…`, a: `an urban area`, w: [`a rural area`, `a game reserve`, `a desert`], why: `Taxi ranks, traffic lights and flats are all signs of a busy town or city.` },
+],
+geo_places: [
+  { q: `Why do farmers often prefer flat land to steep slopes?`, a: `It is easier to plough, plant and build on`, w: [`It always gets more rain`, `It has more gold under it`, `It is closer to the sea`], why: `Steep slopes make ploughing and building hard, and soil can wash away down them.` },
+  { tf: true, q: `True or false: a town that grew around a mine can shrink if the mine closes.`, why: `People came for the mine's jobs. When the jobs end, many families move away to find work.` },
+  { q: `A town sits where a bridge crosses a big river. Why might it grow?`, a: `Travellers and traders pass through it`, w: [`The river makes the land dry`, `Nobody can cross the river elsewhere ever`, `Bridges bring snow`], why: `Places where roads and bridges meet attract travellers and trade, and trade brings people.` },
+],
+geo_move: [
+  { q: `Why do some people move back from a city to the countryside?`, a: `Living costs are high and they may lose their jobs`, w: [`Cities have too few shops`, `Cities have no schools`, `Cities have no roads`], why: `Rent and food can cost a lot in a city. If the job ends, a family may return to a village home.` },
+  { q: `How do more people moving into a city affect its water supply?`, a: `More water is needed, so supply can run short`, w: [`Less water is needed`, `The water gets cheaper for ever`, `Nothing changes`], why: `More people means more water for drinking, washing and cooking, so pipes and dams are put under strain.` },
+  { tf: true, q: `True or false: today, more than half of the world's people live in towns and cities.`, why: `Since about 2007 more people worldwide have lived in urban areas than in rural ones.` },
+],
+geo_globe: [
+  { q: `Which of these big cities is in Nigeria?`, a: `Lagos`, w: [`Nairobi`, `Accra`, `Cairo`], why: `Lagos is in Nigeria. Nairobi is in Kenya, Accra in Ghana and Cairo in Egypt.` },
+  { tf: true, q: `True or false: Africa has more people than Europe.`, why: `Africa has well over a billion people, while Europe has fewer than a billion.` },
+  { q: `Which continent lies directly north of Africa, across the Mediterranean Sea?`, a: `Europe`, w: [`Antarctica`, `South America`, `Australia`], why: `Europe lies just across the Mediterranean from North Africa.` },
+],
+geo_climate: [
+  { tf: true, q: `True or false: a place high up in the mountains is usually colder than a place near the sea.`, why: `The higher you go, the colder the air gets.` },
+  { q: `Which of these regions is dry, with very few people?`, a: `The Karoo`, w: [`The KwaZulu-Natal coast`, `The Garden Route`, `Durban's beachfront`], why: `The Karoo gets little rain, so few people live there. The others are wetter and busier.` },
+  { q: `A long time with very little rain is called a ___.`, t: [`drought`, `a drought`], why: `A drought dries up rivers and dams and makes farming hard.`, h: `It starts with d and can ruin a harvest.` },
+],
+geo_pop: [
+  { q: `2 400 people live on 8 km² of land. What is the population density?`, a: `300 people per km²`, w: [`30 people per km²`, `3 people per km²`, `19 200 people per km²`], why: `2 400 ÷ 8 = 300 people per km².`, h: `Divide the people by the area.` },
+  { q: `Moving OUT of a country to live somewhere else is called…`, a: `emigration`, w: [`immigration`, `a census`, `urbanisation`], why: `Emigrants leave a country. Immigrants arrive in a new one.` },
+  { q: `Which African country has the most people?`, a: `Nigeria`, w: [`Egypt`, `Ethiopia`, `South Africa`], why: `Nigeria has the biggest population in Africa, with well over 200 million people.` },
+],
+geo_live: [
+  { q: `Which of these is a way people adapt to a cold climate?`, a: `They wear thick clothes and heat their homes`, w: [`They paint their houses white`, `They build houses with big open windows`, `They plant crops that need lots of water`], why: `Warm clothes and heating help people stay alive when it is cold.` },
+  { tf: false, q: `True or false: everyone in the same country lives in exactly the same way.`, why: `Even in one country, people's homes, food and customs differ with where they live and their culture.` },
+  { q: `Food, clothing and shelter are basic human ___.`, t: [`needs`, `need`], why: `People cannot live without food, clothing and shelter, so they are basic needs.`, h: `Things people must have to live.` },
+],
+geo_rural: [
+  { tf: true, q: `True or false: gravel roads are more common in rural areas than in cities.`, why: `Cities mostly have tarred roads. Roads to far-off farms are often gravel.` },
+  { q: `Why do many rural homes have water tanks or boreholes?`, a: `Town water pipes often don't reach them`, w: [`Rural homes never need water`, `Cities forbid water tanks`, `Rain never falls in the countryside`], why: `Pipes from the town stop where the houses stop, so farms collect rain or pump water from underground.` },
+  { q: `Which job would you most likely do in a rural area?`, a: `Shepherd`, w: [`Bank teller in a shopping mall`, `Traffic officer in a city centre`, `Lift engineer in a tower block`], why: `A shepherd looks after sheep on open land. The other jobs belong in busy urban areas.` },
+],
+geo_world: [
+  { q: `Many Mongolians traditionally live in round felt tents. What are these tents called?`, a: `Gers`, w: [`Igloos`, `Teepees`, `Rondavels`], why: `Mongolian herders on the grassy plains use gers, which are easy to take down and carry.` },
+  { q: `The cold region around the North Pole is called the ___.`, t: [`Arctic`, `the Arctic`], why: `The Arctic is the icy region around the North Pole. The Inuit live there.`, h: `It is the opposite end of the Earth from Antarctica.` },
+  { q: `Which of these animals is found in the wild in Australia?`, a: `Kangaroo`, w: [`Llama`, `Zebra`, `Reindeer`], why: `Kangaroos live in Australia. Llamas live in South America, zebras in Africa and reindeer in the far north.` },
+],
+sci_sun: [
+  { q: `Which planet in our solar system has the most moons known so far?`, a: `Saturn`, w: [`Mars`, `Earth`, `Mercury`], why: `Saturn has well over a hundred known moons. Mars has two, Earth has one and Mercury has none.` },
+  { q: `What would happen to the Earth if the Sun stopped shining?`, a: `It would become dark and freezing cold`, w: [`It would get hotter`, `Nothing would change`, `Day would last 48 hours`], why: `The Sun gives us light and heat. Without it, almost all life would end.` },
+  { q: `The Sun and everything that orbits it make up the ___ system.`, t: [`solar`, `Solar`], why: `Solar means "of the Sun". The solar system is the Sun and all that travels around it.`, h: `The word means "to do with the Sun".` },
+],
+sci_each: [
+  { q: `Why is Mercury freezing at night, even though it is the closest planet to the Sun?`, a: `It has no atmosphere to hold in the heat`, w: [`It has thick clouds that block the Sun`, `It is made of ice`, `It spins backwards`], why: `With no atmosphere, the heat escapes when the Sun goes down, so nights are very cold.` },
+  { q: `Which gas makes up most of the thin atmosphere of Mars?`, a: `Carbon dioxide`, w: [`Oxygen`, `Hydrogen`, `Chlorine`], why: `Mars's thin atmosphere is mostly carbon dioxide, so we cannot breathe it.` },
+  { tf: false, q: `True or false: the thick atmosphere of Venus is mostly oxygen.`, why: `Venus's atmosphere is mostly carbon dioxide, which traps heat and makes the planet very hot.` },
+],
+sci_years: [
+  { q: `About how many Earth years does Uranus take to go once around the Sun?`, a: `About 84`, w: [`About 12`, `About 29`, `About 5`], why: `Uranus is far from the Sun, so its trip around takes about 84 Earth years.` },
+  { q: `About how long is a year on Venus?`, a: `About 225 Earth days`, w: [`About 88 Earth days`, `About 365 Earth days`, `About 687 Earth days`], why: `Venus is closer to the Sun than Earth, so it goes round in about 225 Earth days.` },
+  { tf: false, q: `True or false: a planet that is closer to the Sun than Earth has a year longer than ours.`, why: `Planets closer to the Sun have a shorter trip, so their years are shorter than ours.` },
+],
+sci_moons2: [
+  { q: `Which of Saturn's moons has a thick atmosphere?`, a: `Titan`, w: [`Phobos`, `Europa`, `Telesto`], why: `Titan is the only moon with a thick atmosphere. Phobos and Telesto have none worth speaking of.` },
+  { tf: true, q: `True or false: craters on the Moon last for a very long time because the Moon has no wind or rain to wear them away.`, why: `With no air or water, nothing wears away a crater, so it can last for millions of years.` },
+  { tf: true, q: `True or false: moons orbit planets, and planets orbit stars.`, why: `A moon orbits its planet, and the planet orbits a star, such as the Sun.` },
+],
+sci_spin: [
+  { q: `Why do different places have different time zones?`, a: `The Earth rotates, so places face the Sun at different times`, w: [`The Sun moves around the Earth`, `Countries take turns to be in the Sun`, `The Moon switches the Sun on and off`], why: `As the Earth spins, noon reaches different places at different times, so the clocks are set differently.` },
+  { tf: true, q: `True or false: the Sun, the Moon and the stars seem to rise in the east because the Earth rotates.`, why: `The Earth spins towards the east, so things in the sky seem to come up in the east and go down in the west.` },
+  { q: `The Earth rotates once every 24 hours. How many times does it rotate in one week?`, a: `7`, w: [`24`, `12`, `28`], why: `One rotation is one day, and a week has 7 days.`, h: `One rotation is one day.` },
+],
+sci_moonmove: [
+  { tf: false, q: `True or false: the Moon's orbit around the Earth is bigger than the Earth's orbit around the Sun.`, why: `The Earth's orbit around the Sun is huge, about 150 million km from the Sun. The Moon is only about 384 000 km from us.` },
+  { q: `Someone standing on the near side of the Moon looks up at the Earth. What do they see?`, a: `The Earth stays in about the same place in the sky`, w: [`The Earth rising and setting every day`, `The Earth spinning round the Moon in a day`, `No Earth at all`], why: `The same side of the Moon always faces us, so from there the Earth hangs in about the same spot.` },
+  { q: `About how far does the Moon move away from the Earth each year?`, a: `About 4 cm`, w: [`About 4 m`, `About 4 km`, `It does not move away`], why: `The Moon drifts away from the Earth by about 4 cm a year, about as fast as your fingernails grow.` },
+],
+sci_compare: [
+  { q: `Of the Sun, the Earth and the Moon, which has oceans of liquid water on its surface?`, a: `The Earth`, w: [`The Sun`, `The Moon`, `All three`], why: `Only the Earth has liquid water on its surface. The Sun is hot gas and the Moon is dry rock.` },
+  { tf: true, q: `True or false: the Moon is about a quarter as wide as the Earth.`, why: `The Moon is about 3 500 km wide and the Earth about 12 750 km, so the Moon is a little over a quarter of Earth's width.` },
+  { tf: true, q: `True or false: gravity on the Moon is much weaker than on the Earth, about one sixth as strong.`, why: `The Moon has far less matter than the Earth, so its pull is only about one sixth of ours.` },
+],
+sci_units: [
+  { q: `How many centimetres are there in 1 metre?`, a: `100`, w: [`10`, `1 000`, `60`], why: `Centi means hundredth, so there are 100 cm in 1 m.` },
+  { tf: true, q: `True or false: a tonne is the same as 1 000 kilograms.`, why: `A tonne is 1 000 kg. A small car weighs about a tonne.` },
+  { q: `Which tool would you use to measure the mass of a bag of mealie meal?`, a: `A scale`, w: [`A ruler`, `A stopwatch`, `A thermometer`], why: `A scale measures mass. A ruler measures length, a stopwatch time and a thermometer temperature.` },
+],
+sci_planets: [
+  { q: `Which planet is fifth from the Sun?`, a: `Jupiter`, w: [`Mars`, `Saturn`, `Uranus`], why: `The order is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, so Jupiter is fifth.` },
+  { tf: true, q: `True or false: Mars is further from the Sun than the Earth is.`, why: `Mars is the fourth planet and Earth is the third, so Mars is further out.` },
+  { q: `Which planet is the third largest in our solar system?`, a: `Uranus`, w: [`Neptune`, `Earth`, `Venus`], why: `Jupiter and Saturn are the two biggest, and Uranus comes third.`, h: `It comes after the two giants with famous bands and rings.` },
+],
+sci_moons: [
+  { q: `Which astronaut stayed in orbit around the Moon while Armstrong and Aldrin walked on it in 1969?`, a: `Michael Collins`, w: [`Yuri Gagarin`, `Alan Shepard`, `Buzz Lightyear`], why: `Michael Collins flew the command module around the Moon while the other two landed.` },
+  { q: `The last time people walked on the Moon was during Apollo 17. In which year was that?`, a: `1972`, w: [`1969`, `1985`, `2001`], why: `Apollo 17 landed in December 1972. No one has walked on the Moon since.` },
+  { tf: true, q: `True or false: in 2023 India landed a spacecraft near the Moon's south pole.`, why: `India's Chandrayaan-3 landed near the Moon's south pole in August 2023.` },
+],
+sci_earth: [
+  { q: `Around which date is the longest day of the year in South Africa?`, a: `About 21 December`, w: [`About 21 June`, `About 1 January`, `About 21 March`], why: `In the southern hemisphere the Sun is highest around 21 December, so that day has the most daylight.` },
+  { tf: true, q: `True or false: the Tropic of Capricorn passes through South Africa.`, why: `The Tropic of Capricorn, a line of latitude, crosses the northern part of South Africa, in Limpopo.` },
+  { q: `What is the shape of the Earth's orbit around the Sun?`, a: `A slightly squashed circle`, w: [`A perfect square`, `A straight line`, `A triangle`], why: `An orbit is an ellipse, a circle that is slightly flattened.` },
+],
+sci_moonspin: [
+  { q: `Which phase of the Moon comes straight after waxing gibbous?`, a: `Full moon`, w: [`New moon`, `Waning crescent`, `First quarter`], why: `The lit part keeps growing until the whole face is lit at full moon.` },
+  { tf: true, q: `True or false: the Moon looks bigger near the horizon, but this is only an illusion.`, why: `The Moon is the same size all night. It only looks bigger when it is low, beside trees and buildings.` },
+  { q: `At which two phases of the Moon are the highest tides, called spring tides?`, a: `New moon and full moon`, w: [`First quarter and last quarter`, `Crescent and gibbous only`, `Only at an eclipse`], why: `At new and full moon the Sun, Moon and Earth line up, and their pulls add together.` },
+],
+sci_spacesys: [
+  { tf: true, q: `True or false: a spacecraft cannot use a parachute to land on the Moon, because the Moon has no air.`, why: `A parachute needs air to push against, and the Moon has none, so landers use rockets to slow down.` },
+  { q: `Why was the SALT telescope built near Sutherland?`, a: `The skies are dark and clear, far from city lights`, w: [`It is right next to the sea`, `It is near a big city`, `It rains there every day`], why: `Sutherland is in the dry Karoo, high up, with dark skies that are good for seeing faint stars.` },
+  { q: `The rover Perseverance landed on the planet ___.`, t: [`Mars`, `the red planet`], why: `Perseverance landed on Mars in February 2021.`, h: `It is the red planet.` },
+],
+his_vote: [
+  { q: `What does it mean to register as a voter?`, a: `To put your name on the voters' roll so you may vote`, w: [`To join a political party`, `To pay the government a fee`, `To choose the winner before election day`], why: `You must be on the voters' roll before you can vote in an election.` },
+  { tf: true, q: `True or false: in a fair election, every adult citizen's vote counts the same, whether they are rich or poor.`, why: `In a democracy each vote carries equal weight.` },
+  { q: `The party that wins the most votes in an election forms the ___.`, t: [`government`], why: `The winning party leads the country as the government.`, h: `The people in charge who make laws and see that they are followed.` },
+],
+his_1994: [
+  { q: `Which body wrote South Africa's final Constitution after the 1994 election?`, a: `The Constitutional Assembly`, w: [`The army`, `A single judge`, `The United Nations`], why: `Members of Parliament, sitting as the Constitutional Assembly, wrote the final Constitution.` },
+  { tf: false, q: `True or false: the 1994 election was the first election of any kind ever held in South Africa.`, why: `Elections had been held before, but most people were not allowed to vote in them. 1994 was the first for all adult citizens.` },
+  { q: `In December 1996 President Mandela signed the Constitution into law in a township called ___.`, t: [`Sharpeville`], why: `He signed it at Sharpeville, a place linked to the struggle for human rights.`, h: `A Gauteng township with a history of protest.` },
+],
+his_equal: [
+  { q: `What is a right?`, a: `Something every person may have or do, protected by law`, w: [`A rule that only adults must follow`, `A prize for good behaviour`, `A favour that a ruler may take back`], why: `Rights belong to everyone, and the law protects them.` },
+  { tf: false, q: `True or false: a person loses all their rights once they are accused of a crime.`, why: `An accused person keeps their rights, including a fair trial and a lawyer.` },
+  { q: `Which public holiday, on 21 March, reminds us that everyone has rights?`, a: `Human Rights Day`, w: [`Youth Day`, `Heritage Day`, `Women's Day`], why: `Human Rights Day is on 21 March each year.` },
+],
+his_song: [
+  { q: `What is a choir?`, a: `A group of people who sing together`, w: [`A kind of musical instrument`, `A type of hymn`, `A place where songs are written down`], why: `A choir is a group of singers, and Enoch Sontonga trained one.` },
+  { tf: false, q: `True or false: the words of Nkosi Sikelel' iAfrika were first written in English.`, why: `Enoch Sontonga first wrote it in isiXhosa.` },
+  { q: `The music that goes with the words of a song is its ___.`, t: [`melody`, `tune`], why: `The tune of a song is called its melody.`, h: `It is what you hum when you don't know the words.` },
+],
+his_healers: [
+  { q: `What is a symptom?`, a: `A sign that shows something is wrong with your body`, w: [`A medicine from a pharmacy`, `A kind of doctor`, `A place where patients wait`], why: `A fever or a cough is a symptom, and doctors and healers look at symptoms to find the cause.` },
+  { tf: true, q: `True or false: traditional healers in South Africa are also called traditional health practitioners.`, why: `The law uses the name traditional health practitioners for sangomas and herbalists.` },
+  { q: `A person who is ill and being treated by a doctor is called a ___.`, t: [`patient`], why: `A patient is someone who receives medical care.`, h: `It also means being calm and willing to wait.` },
+],
+his_plants: [
+  { q: `Which desert plant did the San chew to help them cope with hunger and thirst on long hunts?`, a: `Hoodia`, w: [`Rooibos`, `Maize`, `Sugar cane`], why: `The San traditionally used hoodia to take away hunger and thirst while out hunting.` },
+  { tf: false, q: `True or false: the aloe grows only in South Africa.`, why: `Aloes grow in other parts of Africa too, and in Madagascar. South Africa has many kinds.` },
+  { q: `Why do herbalists often dry plant leaves before storing them?`, a: `So they keep for a long time without rotting`, w: [`To make them taste sweeter`, `To make them heavier`, `To turn them into bark`], why: `Dried leaves do not rot, so they can be stored and used later.` },
+],
+his_sangoma: [
+  { q: `What is a ritual?`, a: `A set of actions done in a special way for a special purpose`, w: [`A kind of medicine`, `A plant that heals`, `A room in a hospital`], why: `A ritual is done the same way each time. The dances and cleansing in a sangoma's training are rituals.` },
+  { tf: false, q: `True or false: in this tradition, a person becomes a sangoma simply by deciding to, with no calling from the ancestors.`, why: `The tradition says the ancestors choose the person and give them a gift.` },
+  { q: `What do we call a belief or a way of doing things that is passed down from older people to younger ones?`, a: `A tradition`, w: [`An invention`, `An experiment`, `An election`], why: `Traditions such as sangoma training are handed down over many years.` },
+],
+his_germs: [
+  { q: `Which of these is a common sign of TB?`, a: `A cough that lasts for weeks`, w: [`A broken bone`, `A sore toe`, `Sneezing near flowers`], why: `A cough that lasts weeks is a typical sign of TB, so a doctor should be seen.` },
+  { tf: false, q: `True or false: before germs were discovered, everyone knew that tiny living things caused illness.`, why: `Nobody knew. People blamed things such as bad air. Pasteur and Koch showed germs were the cause.` },
+  { q: `Washing your hands with ___ and water helps get rid of germs.`, t: [`soap`], why: `Soap lifts germs off your skin so that the water can rinse them away.`, h: `It lathers up.` },
+],
+his_jenner: [
+  { q: `Why does it help everyone when most people in a community are vaccinated?`, a: `The disease finds it hard to spread, so others are safer too`, w: [`Everybody becomes immune without a vaccine`, `Germs become friendly`, `The vaccine cures people who are already very ill`], why: `With few people able to catch the disease, it cannot spread easily, which also protects people who cannot be vaccinated.` },
+  { tf: true, q: `True or false: people no longer get the smallpox vaccine as a routine jab, because the disease has been wiped out.`, why: `Smallpox is gone from the world, so routine vaccination stopped.` },
+  { q: `Your body's ___ system is what fights germs, and a vaccine trains it.`, t: [`immune`], why: `The immune system learns from a vaccine how to fight a germ.`, h: `It means protected, as in being "immune to" something.` },
+],
+his_fleming: [
+  { q: `What does "antibiotic resistance" mean?`, a: `Bacteria that no longer die when an antibiotic is used`, w: [`A patient who refuses to take medicine`, `A medicine that cannot be bought`, `Mould that grows faster on bread`], why: `If antibiotics are overused, some bacteria change so that the medicine stops working on them.` },
+  { tf: false, q: `True or false: antibiotics work like vaccines, by training the body's own defences.`, why: `Antibiotics kill bacteria or stop them multiplying. A vaccine is what trains the body.` },
+  { q: `Why do doctors ask a patient whether they are allergic to penicillin?`, a: `Some people become very ill if they take it`, w: [`It only works on people with mould allergies`, `It makes germs grow faster`, `It can only be used once in a lifetime`], why: `Some people have a bad reaction to penicillin, so doctors check first.` },
+],
+his_surgery: [
+  { q: `Which member of an operating team hands the surgeon the correct instruments?`, a: `The theatre nurse`, w: [`The receptionist`, `The pharmacist`, `The radiographer`], why: `A theatre nurse prepares the instruments and passes them to the surgeon.` },
+  { tf: true, q: `True or false: before anaesthetics, surgeons had to work as fast as they could.`, why: `The patient felt every cut, so a quick operation caused less suffering.` },
+  { q: `A hospital worker who looks after patients before and after operations is a ___.`, t: [`nurse`], why: `Nurses care for patients before and after an operation.`, h: `Often seen wearing a uniform on a ward.` },
+],
+his_aids: [
+  { q: `Which part of your blood carries oxygen around your body?`, a: `Red blood cells`, w: [`White blood cells`, `Platelets`, `Stomach acid`], why: `Red blood cells carry oxygen. White blood cells fight germs and platelets help blood clot.` },
+  { tf: false, q: `True or false: a healthy adult can give blood only once in their life.`, why: `Healthy adults can donate again after a few months, and many do it regularly.` },
+  { q: `Blood from a bag goes into a patient through a tube called a ___.`, t: [`drip`], why: `The tube is a drip, which lets the blood flow slowly into a vein.`, h: `It also describes how water falls from a tap that isn't closed.` },
+],
+his_heart: [
+  { q: `What was Louis Washkansky's job before he became ill?`, a: `A grocer`, w: [`A teacher`, `A farmer`, `A bus driver`], why: `He had been a grocer in Cape Town before his heart failed.` },
+  { tf: true, q: `True or false: news of the first heart transplant reached newspapers all around the world within days.`, why: `It had never been done before, so it was big news everywhere.` },
+  { q: `Before operating on a person, Barnard's team practised transplants on which animal?`, a: `Dogs`, w: [`Chickens`, `Snakes`, `Lions`], why: `They practised on dogs first, to learn how to do it safely.` },
+],
+his_views: [
+  { q: `What does it mean if a newspaper story is biased?`, a: `It leans unfairly for or against something`, w: [`It contains only checked facts`, `It has no headline`, `It is very short`], why: `A biased story pushes one point of view instead of treating both sides fairly.` },
+  { tf: true, q: `True or false: the words a writer chooses for a headline can show what the writer thinks.`, why: `Words such as "disgraceful" or "miracle" show an opinion.` },
+  { q: `A person who writes stories for a newspaper is called a ___.`, t: [`journalist`, `reporter`], why: `Journalists, also called reporters, write the news.`, h: `They report what has happened.` },
+],
+his_democracy: [
+  { q: `What is a referendum?`, a: `A vote by the people on one question`, w: [`An election for a new president`, `A court case about the law`, `A report written by the government`], why: `In a referendum, voters answer a single question, such as yes or no.` },
+  { tf: false, q: `True or false: in South Africa, every voter chooses the president directly.`, why: `Voters choose parties for the National Assembly, and its members then elect the president.` },
+  { q: `A party that is not part of the government and keeps watch on it is called the ___ party.`, t: [`opposition`], why: `The opposition questions the government and offers other ideas.`, h: `The word means being against something.` },
+],
+his_justice: [
+  { q: `What is the title of the head of South Africa's judges?`, a: `Chief Justice`, w: [`Prime Minister`, `Speaker`, `Public Protector`], why: `The Chief Justice leads the judiciary and the Constitutional Court.` },
+  { tf: false, q: `True or false: the police may keep an arrested person in a cell for as long as they like without taking them to court.`, why: `The Constitution says an arrested person must be brought before a court within 48 hours.` },
+  { q: `If a person thinks a court got a decision wrong, they can ask a higher court to look at it again. This is called an ___.`, t: [`appeal`], why: `An appeal asks a higher court to review the decision.`, h: `It starts with the letter a.` },
+],
+his_anthem: [
+  { q: `What is the main message of the English words at the end of the anthem?`, a: `Come together, stand united and work for freedom`, w: [`Win every sporting match`, `Obey the president`, `Never forget the old government`], why: `The English lines call on everyone to unite and strive for freedom in our land.` },
+  { tf: true, q: `True or false: the national anthem is usually played when winning athletes get their gold medals.`, why: `At big sports events the winner's anthem is played at the medal ceremony.` },
+  { q: `The English part of the anthem ends "in South Africa, our ___".`, t: [`land`], why: `The last line is "in South Africa, our land".`, h: `Another word for country or soil.` },
+],
+his_medicine: [
+  { q: `Which Dutch scientist was the first to see bacteria through a microscope he made himself?`, a: `Antonie van Leeuwenhoek`, w: [`Isaac Newton`, `Edward Jenner`, `Florence Nightingale`], why: `Leeuwenhoek saw tiny living things in the 1670s using lenses he made.` },
+  { tf: true, q: `True or false: honey is still used today in some medical dressings for wounds.`, why: `Medical-grade honey helps keep wounds clean, as it did in ancient Egypt.` },
+  { q: `A doctor who specialises in treating children is a ___.`, t: [`paediatrician`, `pediatrician`], why: `A paediatrician is a doctor for babies, children and teenagers.`, h: `It begins with the letter p.` },
+],
+his_modern: [
+  { q: `Louis Pasteur's vaccine saved a boy who had been bitten by a dog with which disease?`, a: `Rabies`, w: [`Malaria`, `Smallpox`, `Polio`], why: `In 1885 Pasteur gave a rabies vaccine to a bitten boy, who survived.` },
+  { q: `Which thin tube with a tiny camera lets doctors look inside the body?`, a: `An endoscope`, w: [`A stethoscope`, `A telescope`, `A thermometer`], why: `An endoscope is passed into the body so doctors can see inside without a big cut.` },
+  { q: `Diseases such as measles and polio can be prevented with ___.`, t: [`vaccines`, `vaccine`, `vaccination`, `vaccinations`, `immunisation`], why: `Vaccines teach the body to fight a germ before the disease strikes.`, h: `A jab given at a clinic.` },
+],
+his_heart_more: [
+  { q: `In which country did Christiaan Barnard train in heart surgery before his famous operation?`, a: `The United States`, w: [`Japan`, `Brazil`, `Russia`], why: `He studied and trained in America, in Minnesota, before returning to Cape Town.` },
+  { tf: true, q: `True or false: one organ donor can help to save several lives.`, why: `A donor's heart, kidneys, liver and lungs can each go to a different patient.` },
+  { q: `Before a transplant, doctors check that the donor's blood ___ matches the patient's.`, t: [`group`, `type`], why: `Matching blood groups lowers the risk that the body will reject the new organ.`, h: `A, B, AB or O.` },
+],
+gk_space: [
+  { q: `Which animal was the first to orbit Earth, aboard a Soviet spacecraft in 1957?`, a: `A dog named Laika`, w: [`A chimpanzee named Ham`, `A cat named Felix`, `A mouse named Albert`], why: `Laika travelled on Sputnik 2, only a month after Sputnik 1. Her flight showed scientists that a living animal could survive being launched into space.` },
+  { q: `Which spacecraft part carried astronauts down from lunar orbit to land on the Moon in 1969?`, a: `The lunar module`, w: [`The space shuttle`, `The command module`, `The Hubble telescope`], why: `The lunar module landed on the Moon. The command module stayed in orbit and brought the astronauts home.` },
+  { q: `The planet Mars is named after the Roman god of…`, a: `war`, w: [`love`, `the sea`, `travel and messages`], h: `Its red colour reminded the ancient Romans of blood.`, why: `Mars looks red in the night sky, so the Romans linked it to their god of war. Venus was named for love, Neptune for the sea and Mercury for messages.` },
+  { tf: true, q: `True or false: astronauts get a little taller while they live on the International Space Station.`, why: `With no gravity squashing them down, the bones of the spine spread out a little, so astronauts can grow a few centimetres. They shrink back to normal soon after coming home.` },
+  { tf: false, q: `True or false: the Moon makes its own light, like the Sun does.`, why: `The Moon is a ball of rock that only reflects sunlight, like a giant mirror. We see the half that the Sun is shining on.` },
+  { q: `The cooler, darker patches that can appear on the surface of the Sun are called ___.`, t: [`sunspots`, `sun spots`, `sunspot`, `sun spot`], h: `You can see them through a safe solar filter as dark marks on the Sun's face.`, why: `Sunspots look dark only because they are cooler than the rest of the Sun's surface. Some are bigger than the whole Earth.` },
+],
+gk_animals: [
+  { q: `What do giant pandas eat almost all of the time?`, a: `Bamboo`, w: [`Fish`, `Fruit`, `Eucalyptus leaves`], why: `A giant panda can spend more than 12 hours a day eating, and may munch over 10 kg of bamboo.` },
+  { q: `Which is the biggest land animal alive today?`, a: `The African elephant`, w: [`The white rhino`, `The hippo`, `The giraffe`], why: `A big male African elephant can weigh as much as 6 000 kg. The giraffe is the tallest animal, but it is much lighter.` },
+  { q: `When some animals, like bears, sleep deeply through the cold months to save energy, it's called…`, a: `hibernation`, w: [`migration`, `camouflage`, `metamorphosis`], why: `While hibernating, an animal's heartbeat and breathing slow right down, so it can live off the fat stored in its body. Migration means travelling a long way to somewhere warmer or with more food.` },
+  { tf: true, q: `True or false: penguins are birds, even though they can't fly.`, why: `Penguins have feathers, lay eggs and have wings, but their wings work like flippers for swimming. Some can dive for several minutes.` },
+  { tf: true, q: `True or false: snakes have no eyelids.`, why: `A snake's eye is covered by a clear scale that never opens or closes, so it sleeps with its eyes uncovered. The scale is shed along with the rest of its skin.` },
+  { q: `A baby swan is called a ___.`, t: [`cygnet`, `cygnets`], h: `It starts with "c" and is a young swan's special name, like "joey" is for kangaroos.`, why: `Cygnets are usually grey or brown when they hatch. They turn white as they grow up.` },
+],
+gk_sa: [
+  { q: `Which South African city is nicknamed the "Mother City"?`, a: `Cape Town`, w: [`Durban`, `Pretoria`, `Bloemfontein`], why: `Cape Town is the oldest city in the country, because it was the first place in South Africa where Europeans settled, in 1652.` },
+  { q: `In isiZulu, the greeting "Sawubona" is often explained as meaning…`, a: `I see you`, w: [`Goodbye`, `Thank you`, `Please come in`], why: `It's used as hello, and it means you really notice the other person. You answer with "Yebo", meaning yes, or "Sawubona" back.` },
+  { q: `Freedom Day, on 27 April, remembers…`, a: `the first elections where everyone could vote, in 1994`, w: [`the Soweto uprising of 1976`, `the Springboks winning the 1995 Rugby World Cup`, `the day Nelson Mandela was born`], why: `On 27 April 1994, millions of South Africans of every race voted together for the first time. Nelson Mandela became the president soon after.` },
+  { tf: true, q: `True or false: South Africa shares a border with six other countries.`, why: `They are Namibia, Botswana, Zimbabwe, Mozambique, eSwatini and Lesotho. Lesotho sits completely inside South Africa.` },
+  { tf: true, q: `True or false: Table Mountain was voted one of the New7Wonders of Nature in 2011.`, why: `People around the world voted online to pick seven natural wonders. Table Mountain was one of them, along with places like the Amazon rainforest.` },
+  { q: `Which sport do the Proteas play?`, a: `Cricket`, w: [`Rugby`, `Soccer`, `Hockey`], why: `The Proteas are South Africa's national cricket team, named after the national flower.` },
+],
+gk_world: [
+  { q: `What is the capital city of Japan?`, a: `Tokyo`, w: [`Beijing`, `Seoul`, `Bangkok`], why: `Tokyo is one of the biggest cities in the world. Japan's earlier capital, Kyoto, is famous for its temples.` },
+  { q: `What is the capital city of the United States of America?`, a: `Washington, D.C.`, w: [`New York`, `Los Angeles`, `Chicago`], why: `New York is bigger and better known, but the President lives in the White House in Washington, D.C. The city is named after the first President, George Washington.` },
+  { q: `In the usual way of counting, how many continents are there?`, a: `Seven`, w: [`Five`, `Six`, `Nine`], why: `They are Africa, Antarctica, Asia, Australia (Oceania), Europe, North America and South America.` },
+  { tf: true, q: `True or false: the Suez Canal in Egypt lets ships sail between the Mediterranean Sea and the Red Sea.`, why: `The canal was dug by people and opened in 1869. Ships that use it don't have to sail all the way around Africa.` },
+  { tf: false, q: `True or false: Africa is the biggest continent in the world by area.`, why: `Asia is the biggest continent. Africa is second, and it is about three times the size of Europe.` },
+  { q: `The Netherlands is famous for its windmills, cheese and fields of colourful ___.`, t: [`tulips`, `tulip`], h: `These spring flowers grow from bulbs.`, why: `Every spring, huge fields near the coast of the Netherlands bloom in red, yellow and pink tulips.` },
+],
+gk_sport: [
+  { q: `In soccer, what happens to a player who is shown a red card?`, a: `He is sent off for the rest of the match`, w: [`He gets a free kick`, `He is swapped for a substitute`, `He gets a friendly warning`], why: `The team plays on with one player fewer, and the sent-off player can't be replaced. A yellow card is the warning.` },
+  { q: `On a motocross track, what is a tabletop jump?`, a: `A jump with a flat top between the take-off and the landing`, w: [`A jump with a deep gap between the ramps`, `A jump made from a row of small bumps`, `A jump that is only used when the track is muddy`], why: `You can land on the flat top if you come up short, so it's safer than a jump with a gap. A row of small bumps is called the whoops.` },
+  { q: `Which country's rugby team is nicknamed the All Blacks?`, a: `New Zealand`, w: [`Australia`, `Wales`, `Argentina`], why: `They wear all black and perform a haka, a traditional Maori war dance, before each match.` },
+  { tf: true, q: `True or false: cars, trucks and motorbikes all race together in the Dakar Rally.`, why: `They race in different classes, but they all follow the same route. Bikes usually start first.` },
+  { tf: false, q: `True or false: in rugby union, you score a try by kicking the ball over the crossbar.`, why: `A try is scored by placing the ball on the ground over the opposing team's try line. A kick over the crossbar scores a conversion, a penalty or a drop goal.` },
+  { q: `In cricket, a batter who scores 100 runs in one innings has made a ___.`, t: [`century`, `a century`, `ton`, `a ton`], h: `It's also a word for 100 years.`, why: `Batters raise their bats to the crowd when they reach a century. A batter who gets 100 is often said to have scored a "ton".` },
+],
+gk_inventions: [
+  { q: `Thomas Edison's phonograph, built in 1877, was the first machine that could…`, a: `play back recorded sound`, w: [`make telephone calls`, `send pictures through the air`, `print newspapers`], why: `It recorded sound as wiggles on a rotating cylinder, then played it back. Edison's first recording was of him reciting "Mary had a little lamb".` },
+  { q: `A material that does not let electricity flow through it easily, such as rubber or plastic, is called an…`, a: `insulator`, w: [`conductor`, `amplifier`, `generator`], why: `Electrical wires are covered in plastic insulation, so you don't get a shock when you touch them. Copper inside the wire is the conductor.` },
+  { q: `A builder's spirit level has a small bubble in a tube of liquid. What does it show?`, a: `Whether a surface is perfectly flat`, w: [`How hot a surface is`, `How heavy a wall is`, `How fast the wind is blowing`], why: `When the bubble sits in the middle of the markings, the surface is level. Builders use it so that floors and walls are straight.` },
+  { tf: true, q: `True or false: an aeroplane's wings are shaped so that air flowing past them helps to lift the plane.`, why: `The curved, tilted wing makes air flow faster over the top and pushes air down below. The air pushes back, which lifts the plane.` },
+  { tf: false, q: `True or false: rubber is a good conductor of electricity.`, why: `Rubber is an insulator. That's why electricians wear rubber gloves and why tyres don't carry electricity to the ground.` },
+  { q: `A sound that bounces back off a cliff or a big wall so that you hear it again is called an ___.`, t: [`echo`, `an echo`, `echoes`], h: `Shout in a big empty hall and you will hear it.`, why: `Sound waves reflect off hard surfaces. Bats and dolphins use echoes to find their way and their food.` },
+],
+gk_body: [
+  { q: `Which mineral, found in milk and cheese, helps keep your bones and teeth strong?`, a: `Calcium`, w: [`Helium`, `Mercury`, `Chlorine`], why: `About 99% of the calcium in your body is in your bones and teeth. Young people need lots of it while their bones are still growing.` },
+  { q: `Which muscle at the front of your upper arm bulges when you bend your elbow?`, a: `The biceps`, w: [`The diaphragm`, `The hamstring`, `The calf`], why: `Biceps means "two heads", because the muscle is joined to the shoulder in two places. The muscle on the other side, the triceps, straightens your arm.` },
+  { q: `How many baby teeth do children usually have once they have all of them?`, a: `20`, w: [`12`, `28`, `32`], why: `They start to fall out at around six years old. Adults have up to 32 teeth, including the wisdom teeth.` },
+  { tf: false, q: `True or false: your heart sits on the right side of your chest.`, why: `Your heart is in the middle of your chest, tilted so that its pointed end leans a little to the left.` },
+  { tf: true, q: `True or false: no two people have the same fingerprints, not even identical twins.`, why: `Twins who started as one egg have the same DNA, but their fingerprints still form differently before birth.` },
+  { q: `Which part of your body breaks food into tiny pieces using strong acid and churning muscles?`, a: `The stomach`, w: [`The lungs`, `The heart`, `The skull`], why: `The stomach mixes food with acid and squeezes it into a thick soup before it moves on.` },
+],
+gk_earth: [
+  { q: `What is the layer of gases that wraps around the Earth called?`, a: `The atmosphere`, w: [`The crust`, `The mantle`, `The core`], why: `It holds the air we breathe, protects us from harmful rays and keeps the planet warm. Most of it lies within 100 km of the ground.` },
+  { q: `What does a barometer measure?`, a: `Air pressure`, w: [`Wind speed`, `Rainfall`, `Air temperature`], why: `Falling air pressure often means that wet and windy weather is on the way. Rising pressure usually brings clear skies.` },
+  { q: `In South Africa, which season starts in September?`, a: `Spring`, w: [`Autumn`, `Summer`, `Winter`], why: `Spring runs from September to November here, when flowers bloom and days get longer. In the northern half of the world, September is the start of autumn.` },
+  { tf: true, q: `True or false: it is usually colder at the top of a high mountain than at the bottom.`, why: `The air gets about 6 °C colder for every 1 000 m you climb. That's why the tops of the Drakensberg can get snow in winter, even when it's warm down below.` },
+  { tf: false, q: `True or false: volcanoes only erupt on land.`, why: `Many volcanoes lie under the sea, and some build up new islands. Hawaii and Iceland were built by erupting volcanoes.` },
+  { q: `Rain, snow, sleet and hail all fall from the sky. Together they are called ___.`, t: [`precipitation`], h: `It's the name for the step in the water cycle after condensation.`, why: `Precipitation is any water that falls from clouds to the ground. After that, it runs into rivers and the sea, and the water cycle starts again.` },
+],
+  });
+  root.RS.addQuestions('kash', '2026-12-13', {
+km_len_words: [
+  { q: `A motocross track is 1 km long. A rider has ridden 600 m of it. How many metres are left?`, a: `400 m`, w: [`600 m`, `40 m`, `1 600 m`], why: `1 km is 1 000 m, and 1 000 m take away 600 m leaves 400 m.`, h: `Change the km to metres first.` },
+  { q: `A path is 3 m long. How long is it in centimetres?`, a: `300 cm`, w: [`30 cm`, `3 000 cm`, `103 cm`], why: `1 m is 100 cm, so 3 m is 3 × 100 = 300 cm.`, h: `How many cm are in 1 m?` },
+  { q: `Which of these is the longest?`, a: `2 m`, w: [`150 cm`, `1 900 mm`, `1 m 80 cm`], why: `In centimetres they are 200 cm, 150 cm, 190 cm and 180 cm. So 2 m is the longest.`, h: `Change them all to the same unit first.` },
+],
+km_mc_words: [
+  { q: `A sack of potatoes has a mass of 10 kg. Mom cooks 2 kg of them. How many kg are left?`, a: `8 kg`, w: [`12 kg`, `9 kg`, `20 kg`], why: `10 kg take away 2 kg leaves 8 kg.` },
+  { tf: true, q: `True or false: 2 L is the same as 2 000 mL.`, why: `1 L is 1 000 mL, so 2 L is 2 × 1 000 = 2 000 mL.` },
+  { q: `A cooldrink can holds 330 mL. How much do three cans hold altogether?`, a: `990 mL`, w: [`660 mL`, `900 mL`, `1 090 mL`], why: `330 + 330 + 330 = 990, so three cans hold 990 mL.`, h: `Add the three cans together.` },
+],
+km_ap_words: [
+  { q: `A rectangular vegetable patch is 9 m long and 6 m wide. What is its area?`, a: `54 m²`, w: [`30 m²`, `15 m²`, `54 m`], why: `Area = length × width, so 9 × 6 = 54 m².`, h: `Area is measured in square units.` },
+  { q: `A square sign has sides of 8 cm. What is its perimeter?`, a: `32 cm`, w: [`64 cm`, `16 cm`, `24 cm`], why: `A square has 4 equal sides, so the perimeter is 4 × 8 = 32 cm.` },
+  { tf: true, q: `True or false: a rectangle that is 10 cm long and 2 cm wide has a perimeter of 24 cm.`, why: `(10 + 2) × 2 = 24 cm. You add all four sides: 10 + 2 + 10 + 2.` },
+],
+ns_sun: [
+  { q: `Which is hotter?`, a: `The surface of the Sun`, w: [`A campfire`, `A cup of hot tea`, `A hot bath`], why: `The Sun is a huge ball of very hot gas, much hotter than anything on Earth.` },
+  { q: `A dark bike seat is left in the sunshine and is hot when you come back. Why?`, a: `The Sun's heat has been reaching it`, w: [`The seat makes its own heat`, `The seat took in heat from the shade`, `The Moon heated it up`], why: `The Sun gives out heat, and it travels through space to warm things on Earth.` },
+  { tf: false, q: `True or false: the Sun stays in the same place in the sky all day.`, why: `The Sun seems to move across the sky from morning to evening, because the Earth is turning.` },
+],
+ns_planets: [
+  { q: `How many planets are closer to the Sun than Jupiter is?`, a: `Four`, w: [`Three`, `Five`, `Six`], why: `Mercury, Venus, Earth and Mars are all closer to the Sun than Jupiter.` },
+  { q: `The planet between Venus and Mars is ___.`, t: [`Earth`, `the Earth`], why: `Going out from the Sun the order is Mercury, Venus, Earth, Mars.`, h: `It is the planet we live on.` },
+  { tf: true, q: `True or false: Uranus is further from the Sun than Saturn is.`, why: `Going away from the Sun, Saturn comes before Uranus.` },
+],
+ns_life: [
+  { q: `Why do farmers plant most crops in open, sunny fields?`, a: `Plants need sunlight to make their food`, w: [`Plants make heat in the sunshine`, `Plants grow better without light`, `Sunshine makes the soil wet`], why: `Plants use the Sun's light to make their own food, so they grow best where there is plenty of sunlight.` },
+  { q: `Which of these gets its energy by eating other living things?`, a: `A lion`, w: [`A maize plant`, `A tree`, `A blade of grass`], why: `Plants make their own food. Animals such as a lion must eat to get their energy.` },
+  { tf: false, q: `True or false: an energy chain can start with an animal.`, why: `An energy chain starts with the Sun, and then plants, which make their own food, come next.` },
+],
+ns_water: [
+  { q: `What happens to the water in a puddle on a freezing night?`, a: `It turns into ice`, w: [`It turns into water vapour`, `It turns into a cloud`, `It runs away into the sea`], why: `When water gets cold enough, it freezes and becomes solid ice.` },
+  { tf: true, q: `True or false: the water cycle never really starts or stops, it just goes round and round.`, why: `A cycle repeats again and again. Water evaporates, condenses, falls as rain and then evaporates again.` },
+  { q: `You leave a bowl of water in the sun for a few days. What happens to the water level?`, a: `It goes down, because the water evaporates`, w: [`It goes up, because the Sun makes new water`, `It stays exactly the same`, `It turns into ice`], why: `The Sun's heat makes the water evaporate into the air as vapour.` },
+],
+ns_share: [
+  { q: `You want to show your class how the Moon changes shape through a month. What would work best?`, a: `A row of labelled drawings in order`, w: [`One drawing with no labels`, `A page of tiny writing`, `A picture of the Sun`], why: `Drawings in order, with labels, let people see each change and what it is called.` },
+  { tf: true, q: `True or false: you should check your spelling on a poster before you show it to others.`, why: `Mistakes can confuse your audience, so it is good to check your work before you share it.` },
+  { q: `Before you speak to Grade 1s, think about which words they will ___.`, t: [`understand`, `know`], why: `Choose simple words that your audience will understand.`, h: `Think about the words that would make sense to a young child.` },
+],
+ns_moon: [
+  { q: `A flag planted on the Moon does not flap like a flag in the wind. Why?`, a: `There is no air, so there is no wind`, w: [`The Moon is too hot for wind`, `Moon dust is too heavy`, `The Moon spins too slowly`], why: `The Moon has no air, so there is no wind to make a flag flap.` },
+  { q: `Which of these is found on the Moon?`, a: `Rocks`, w: [`Rivers`, `Clouds`, `Forests`], why: `The Moon is made of rock, with no liquid water, air or plants.` },
+  { tf: false, q: `True or false: the Moon is a star, because it shines in the night sky.`, why: `The Moon is rock and has no light of its own. It shines because the Sun lights it up.` },
+],
+ns_phases: [
+  { tf: false, q: `True or false: a Crescent Moon has more than half of its lit side showing.`, why: `A Crescent is a thin curved shape. A Gibbous Moon has more than half lit.` },
+  { q: `There was a Full Moon last night. About two weeks from now, which phase will you see?`, a: `New Moon`, w: [`Full Moon`, `Crescent`, `Gibbous`], why: `The phases go from Full Moon back down to New Moon in about 15 days.` },
+  { q: `You want to see faint stars at night. Which Moon phase gives you the darkest sky?`, a: `New Moon`, w: [`Full Moon`, `Gibbous`, `Quarter`], why: `At New Moon hardly any of the lit part shows, so the sky stays dark and faint stars are easier to see.` },
+],
+ns_rockets: [
+  { q: `Why must the fins on a model rocket be the same size and spaced evenly?`, a: `So the rocket flies straight and stays balanced`, w: [`So the rocket looks the same from the back`, `So the rocket weighs more`, `So the rocket can float on water`], why: `Fins that are the same and evenly spaced keep the rocket flying straight instead of tumbling.` },
+  { q: `How do satellites help a driver to find the way?`, a: `They send signals to a GPS in the car`, w: [`They push the car along`, `They light up the road at night`, `They measure the petrol in the tank`], why: `A GPS uses signals from satellites to work out where the car is.` },
+  { tf: true, q: `True or false: a rocket is at its heaviest at lift-off, because its tanks are full.`, why: `A rocket burns fuel as it rises, so it gets lighter and lighter.` },
+],
+en_terms: [
+  { q: `Which sentence uses personification?`, a: `The old tree whispered secrets to the wind.`, w: [`The tree is very tall.`, `The tree fell down in the storm.`, `Dad cut the tree with a saw.`], why: `A tree can't really whisper, so the writer gives it a human action.` },
+  { q: `Which sentence is a simile?`, a: `Her smile was as bright as the sun.`, w: [`The sun is hot today.`, `The sun smiled down on us.`, `She smiled at me.`], why: `It compares her smile to the sun using "as ... as".` },
+  { q: `"The tyre screamed on the tar." This is an example of ___.`, t: [`personification`], why: `A tyre can't really scream, so the writer gives it a human action.`, h: `Can a tyre really scream? Who does?` },
+],
+gk_animals: [
+  { q: `Which of these animals can sleep standing up?`, a: `A horse`, w: [`An octopus`, `A crocodile`, `A snail`], why: `A horse can lock its legs and doze while it stands.` },
+  { q: `How many humps does a dromedary camel have?`, a: `One`, w: [`Two`, `Three`, `None`], why: `A dromedary has one hump. The Bactrian camel has two.` },
+  { q: `Which big spotted cat is a great tree climber and drags its food up into the branches?`, a: `The leopard`, w: [`The lion`, `The cheetah`, `The hippo`], why: `Leopards are strong enough to haul their food up a tree to keep it safe from hyenas and lions.` },
+  { tf: true, q: `True or false: an elephant uses its trunk to smell, to pick things up and to spray water.`, why: `An elephant's trunk is a nose and a hand in one, and it can suck up water and spray it too.` },
+  { q: `A male peacock fans out his colourful ___ to show off.`, t: [`tail`, `tail feathers`, `feathers`], why: `A peacock lifts and spreads his long tail feathers to impress a peahen.`, h: `It is at the back of his body.` },
+  { tf: false, q: `True or false: a snake has eyelids.`, why: `A snake has no eyelids. A clear scale covers each eye, so a snake can't blink.` },
+],
+gk_space: [
+  { q: `What is the International Space Station?`, a: `A big spacecraft where astronauts live and work, circling the Earth`, w: [`A telescope on a mountain`, `A rocket that goes to Mars`, `A town on the Moon`], why: `Astronauts from many countries take turns living on the space station as it circles the Earth.` },
+  { q: `A vehicle that drives over the surface of Mars to explore it is a ___.`, t: [`rover`, `Mars rover`, `a rover`], why: `A rover is a robot car with wheels that scientists drive from Earth.`, h: `It rhymes with "clover".` },
+  { tf: false, q: `True or false: the Earth is the only planet in our solar system that has a moon.`, why: `Many planets have moons. Jupiter and Saturn have dozens.` },
+  { q: `Which planet has the shortest year, taking only about 88 days to go once around the Sun?`, a: `Mercury`, w: [`Neptune`, `Earth`, `Jupiter`], why: `Mercury is closest to the Sun and moves fast, so its year is the shortest.` },
+  { q: `What was the name of the first satellite sent into space, in 1957?`, a: `Sputnik`, w: [`Apollo`, `Voyager`, `Hubble`], why: `Sputnik was a small metal ball that beeped as it circled the Earth.` },
+  { q: `Which planet has two tiny moons?`, a: `Mars`, w: [`Earth`, `Venus`, `Mercury`], why: `Mars has two small moons, Phobos and Deimos. Venus and Mercury have none, and Earth has one.` },
+],
+gk_sa: [
+  { q: `What is the Karoo?`, a: `A huge, dry area in the middle of South Africa`, w: [`A river in KwaZulu-Natal`, `A mountain near Cape Town`, `A big city in Gauteng`], why: `The Karoo is a very large, dry semi-desert area famous for sheep farming and wide open skies.` },
+  { q: `Which name do many South Africans lovingly use for Nelson Mandela?`, a: `Madiba`, w: [`Shaka`, `Mapungubwe`, `Bafana`], why: `Madiba is Mandela's clan name, and many people use it with respect and affection.` },
+  { q: `What is a potjie?`, a: `A round, three-legged iron pot used over a fire`, w: [`A small bakkie`, `A type of biltong`, `A kind of traditional dance`], why: `A potjie is cooked slowly over coals, and the food is called potjiekos.` },
+  { q: `What is Soweto?`, a: `A large township next to Johannesburg`, w: [`A mountain in the Drakensberg`, `A game reserve in Limpopo`, `A beach near Durban`], why: `Soweto is one of the best-known places in South Africa, next to Johannesburg.` },
+  { q: `One hundred cents make one ___.`, t: [`rand`, `a rand`, `R1`], why: `South African money is the rand, and 100 cents make R1.`, h: `Think of the money we use in South Africa.` },
+  { tf: true, q: `True or false: the Orange River flows all the way across South Africa and into the Atlantic Ocean.`, why: `The Orange River starts in Lesotho and ends at the Atlantic Ocean on the west coast.` },
+],
+gk_world: [
+  { q: `In which country is Mount Fuji, a famous mountain shaped like a cone?`, a: `Japan`, w: [`Italy`, `Brazil`, `Egypt`], why: `Mount Fuji is the highest mountain in Japan.` },
+  { q: `What is the capital city of Kenya?`, a: `Nairobi`, w: [`Cairo`, `Harare`, `Maputo`], why: `Nairobi is the capital and biggest city of Kenya.` },
+  { tf: true, q: `True or false: the Pacific Ocean is bigger than all of the land on Earth added together.`, why: `The Pacific Ocean covers more area than every continent together.` },
+  { q: `The ___ are the highest mountain range in the world and Mount Everest is in them.`, t: [`Himalayas`, `Himalaya`, `the Himalayas`], why: `The Himalayas stretch across several countries in Asia.`, h: `The name starts with H.` },
+  { tf: true, q: `True or false: Greenland is the biggest island in the world.`, why: `Greenland is very big, though most of it is covered in ice. Australia is bigger but counts as a continent.` },
+  { q: `Which river flows through the city of Paris?`, a: `The Seine`, w: [`The Thames`, `The Nile`, `The Orange`], why: `The Seine runs through the middle of Paris, past the Eiffel Tower.` },
+],
+gk_sport: [
+  { q: `How many players are on the field for one hockey team?`, a: `11`, w: [`9`, `7`, `15`], why: `A hockey team has 11 players on the field at one time, one of them the goalkeeper.` },
+  { q: `On a motocross track, what is a tabletop jump?`, a: `A jump with a flat top that riders fly across`, w: [`A jump shaped like a pointy mountain`, `A jump made from a real table`, `A ditch riders must go around`], why: `On a tabletop there is a flat part between the take-off and the landing, so riders jump over the whole thing.` },
+  { q: `How long is an Olympic swimming pool?`, a: `50 metres`, w: [`25 metres`, `10 metres`, `100 metres`], why: `Olympic pools are 50 m long, which is twice as long as many school pools.` },
+  { tf: false, q: `True or false: in netball, a player is allowed to run with the ball.`, why: `In netball you must pass or shoot, and you can't run while holding the ball.` },
+  { q: `In basketball, how many points is a shot from behind the big arc worth?`, a: `3 points`, w: [`1 point`, `2 points`, `5 points`], why: `A shot from behind the three-point line scores 3 points.`, h: `The line is named after the number.` },
+  { q: `In the Tour de France, what colour jersey does the race leader wear?`, a: `Yellow`, w: [`Green`, `Blue`, `Red`], why: `The yellow jersey goes to whoever is leading the race overall.` },
+],
+gk_body: [
+  { q: `Why do you sweat when you get hot?`, a: `It helps to cool your body down`, w: [`It makes your skin tougher`, `It warms you up`, `It feeds your muscles`], why: `Sweat dries on your skin, and that takes heat away so you cool down.` },
+  { q: `Which tubes carry blood away from your heart?`, a: `Arteries`, w: [`Veins`, `Nerves`, `Windpipes`], why: `Arteries carry blood away from your heart. Veins bring it back.` },
+  { q: `What are your molars?`, a: `The big, flat back teeth for grinding food`, w: [`The sharp front teeth for biting`, `The pointed teeth for tearing`, `The first teeth that babies grow`], why: `Molars are at the back of your mouth and grind food into small pieces.` },
+  { q: `What is the main job of your small intestine?`, a: `To take goodness from food into your blood`, w: [`To make you breathe`, `To pump blood`, `To help you hear`], why: `Most of the goodness from your food passes into your blood through the walls of the small intestine.` },
+  { tf: true, q: `True or false: your heart beats about 100 000 times every day.`, why: `A heart beats about 70 times a minute, which adds up to roughly 100 000 beats a day.` },
+  { tf: true, q: `True or false: more than half of your body weight is water.`, why: `Water makes up more than half of a person's body, so we must keep drinking it.` },
+],
+gk_how: [
+  { q: `How does a seatbelt help in a car?`, a: `It holds you in your seat if the car stops suddenly`, w: [`It makes the car go faster`, `It stops the doors from opening`, `It keeps the car cool`], why: `When a car stops fast, your body wants to keep going forward. The belt holds you back.` },
+  { tf: true, q: `True or false: with no air, a feather and a hammer fall at the same speed.`, why: `Air slows a feather down. An astronaut showed on the Moon that without air they land together.` },
+  { q: `Why do bike reflectors seem to glow at night?`, a: `They bounce back the light of a car's headlights`, w: [`They make their own light`, `They store light from the Moon`, `They are hot`], why: `A reflector sends light back to where it came from, so a driver sees it.` },
+  { q: `A tool that makes tiny things, such as germs, look much bigger is a ___.`, t: [`microscope`, `a microscope`], why: `A microscope has lenses that make very small things big enough to see.`, h: `It has two lenses and you look through it in a science lab.` },
+  { q: `The pattern of grooves on a tyre is called the ___.`, t: [`tread`, `the tread`], why: `The tread grips the ground and pushes water out of the way.`, h: `It rhymes with "bed".` },
+  { q: `What does a smoke alarm do?`, a: `It makes a loud noise when it senses smoke`, w: [`It puts out fires`, `It cleans the air`, `It shows the time`], why: `A smoke alarm warns people early so they can get out safely.` },
+],
+gk_nature: [
+  { q: `What is a tsunami?`, a: `A huge sea wave, often made by an earthquake under the sea`, w: [`A kind of strong desert wind`, `A very long drought`, `A type of thunderstorm`], why: `A tsunami is a giant wave that can flood the land near the coast.` },
+  { tf: true, q: `True or false: a cactus stores water in its thick stem.`, why: `A cactus stores water so that it can survive in dry places.` },
+  { q: `A huge, slow-moving river of ice is called a ___.`, t: [`glacier`, `a glacier`], why: `A glacier forms from snow that packs into ice over many years and then slowly slides downhill.`, h: `It starts with G.` },
+  { q: `What is a savanna?`, a: `Open grassland with a few scattered trees`, w: [`A thick, wet rainforest`, `A hot sandy desert`, `A frozen plain`], why: `Much of Africa's wildlife lives on the savanna, where grass is food for many animals.` },
+  { q: `What makes the leaves of most plants green?`, a: `Chlorophyll`, w: [`Pollen`, `Nectar`, `Sap`], why: `Chlorophyll is a green substance in leaves that helps the plant to make food from sunlight.` },
+  { q: `How many colours do we usually say a rainbow has?`, a: `Seven`, w: [`Three`, `Five`, `Ten`], why: `The colours are red, orange, yellow, green, blue, indigo and violet.` },
+],
+  });
+})(typeof window !== 'undefined' ? window : globalThis);
+
 /* Big Air: a short ramp-and-tricks side game, opened by the day's pit pass.
    Hold to rev, launch off the kicker, trick in the air, lean to match the landing slope.
    Scores are style points for his own records only. It never earns shop points. */
@@ -23506,7 +23988,7 @@ ${t && H > W && W < 600 ? '<li>Tip: turn your phone sideways for a bigger view.<
   // ---------- staying up to date ----------
   // An open tab or a home screen app keeps running the page it first loaded, old prices and all. So it asks which version
   // is live when it comes back into view and every few minutes, and swaps over between races. build.mjs fills in BUILD.
-  const BUILD = 'e7840841e1';
+  const BUILD = 'dc1ec566f2';
   const BACK_KEY = 'holeshot.back.v1';
   const TRIED_KEY = 'holeshot.tried.v1';
   let liveBuild = null;
